@@ -32,6 +32,16 @@ SAY = [
     ("NPU", "N P U"), ("EV", "E V"), ("EVs", "E Vs"), ("LLM", "L L M"),
     ("FP8", "F P 8"), ("FP4", "F P 4"), ("FP16", "F P 16"), ("TOPS", "tops"),
     ("US$", "US dollars "), ("RMB", "R M B"), ("km/h", "kilometers per hour"),
+    # Chinese names and places Kokoro tends to mangle (phonetic spellings)
+    ("Xing4.1", "Shing 4.1"), ("Xing4.0", "Shing 4.0"), ("Qwen", "Chwen"), ("Xi Jinping", "Shee Jin-ping"), ("Li Qiang", "Lee Chyahng"), ("Xing", "Shing"),
+    ("Xingchen", "Shing-chen"), ("Shenzhou", "Shen-joe"), ("Tiangong", "Tyen-gong"), ("Jiuquan", "Jyo-chwen"),
+    ("Xichang", "Shee-chahng"), ("Taiyuan", "Tie-yuen"), ("Wenchang", "Wen-chahng"), ("Zhenwu", "Jen-woo"),
+    ("Bailian", "Bai-lyen"), ("Hua Hong", "Hwah Hong"), ("Yangwang", "Yahng-wahng"), ("Dingyao", "Ding-yow"),
+    ("Zeekr", "Zeeker"), ("Xiaomi", "Shao-mee"), ("Zhipu", "Jee-poo"), ("Hangzhou", "Hahng-joe"),
+    ("Shenzhen", "Shen-jen"), ("Guangzhou", "Gwahng-joe"), ("Chongqing", "Chong-ching"),
+    ("Hefei", "Huh-fay"), ("Suzhou", "Soo-joe"), ("Tsinghua", "Ching-hwah"),
+    ("Doubao", "Doe-bao"), ("Moonshot", "Moonshot"), ("SK Hynix", "S K Hynix"), ("ISSCC", "I S S C C"),
+    ("LTPO", "L T P O"), ("OTA", "O T A"), ("IONIQ", "Ionic"), ("LiDAR", "lidar"), ("eVTOL", "e-V-tol"),
 ]
 WORD_EDGE = r"(?<![A-Za-z0-9]){}(?![A-Za-z0-9])"
 

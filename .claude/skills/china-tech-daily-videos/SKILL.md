@@ -61,14 +61,14 @@ Write `$OUT/research.md`: for each chosen topic, a headline, why it was chosen (
 Save as `$OUT/scripts/NN-short-slug.json` (NN = 01–10). The schema is below; see `SKILL/examples/sample_video.json` for a complete example.
 
 Script rules:
-- **Length**: 6–8 content scenes and **270–320 words of narration in total**. Kokoro speaks about 150 words a minute, and the CTA adds about 10 seconds, so this gives about 2 minutes.
+- **Length**: 6–7 content scenes and **210–250 words of narration in total**. With scene pauses Kokoro averages about 125 words a minute, and the CTA adds about 12 seconds, so this gives about 2 minutes (tested: 247 words → 126 s, 196 words → 101 s).
 - Scene 1 is a `title` scene with a hook in the narration. The story follows: what happened, the key numbers, a comparison or context, a timeline or what's next, and why it matters.
 - Use a **different visual type** for consecutive scenes where possible: stats, compare, bars, timeline, bullets, quote.
 - Narration is spoken English for a smart general audience. Keep sentences short, avoid jargon and expand acronyms once.
 - On-screen text stays short: titles ≤ 45 characters, stat values ≤ 10 characters, bullet points ≤ 70 characters.
 - Do NOT add a `cta` scene and do not mention AITourChina.com yourself. The script adds the fixed closing line automatically: "If you want to learn more about the AI and robotics scene here in China, please go to AITourChina.com."
 - `sources`: short outlet names (for example `["SCMP", "Reuters", "Company website"]`), shown on the closing slide.
-- Pronunciation: common acronyms and company names (UBTech, XPeng, BYD, SMIC, CATL, HBM, FP8, $ amounts, %) are converted automatically. For Chinese personal or product names Kokoro may mangle, add a `"speak"` field to that scene with a phonetic spelling. The caption still uses `narration`.
+- Pronunciation: common acronyms, company names and many Chinese place and person names (UBTech, XPeng, BYD, SMIC, HBM, FP8, Qwen, Shenzhou, Tiangong, Li Qiang, Guangzhou, $ amounts, %) are converted automatically by the `SAY` list in `make_video.py`; add new recurring names there. For Chinese personal or product names Kokoro may mangle, add a `"speak"` field to that scene with a phonetic spelling. The caption still uses `narration`.
 - Pick an `accent` color that fits the story (hex). Defaults are red `#e5242c`/`#ff6b6b`; good alternatives are blue `#3d8bff`/`#7fb0ff`, green `#19d39b`/`#6ff0c4`, orange `#ff8a2a`/`#ffb36b`, and purple `#8b5cf6`/`#b69cff`.
 
 ### JSON schema

@@ -25,9 +25,9 @@ h1{font-size:44px;line-height:1.12;margin-top:10px;font-weight:800;max-width:110
 /* stats */
 .grid{display:grid;gap:18px;margin-top:30px}
 .st{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 24px;border-top:3px solid var(--acc)}
-.st .n{font-size:54px;font-weight:800;line-height:1.05;white-space:nowrap}
+.st .n{font-size:58px;font-weight:800;line-height:1.1;white-space:nowrap;overflow:hidden}
 .st .n small{font-size:22px;color:var(--mute);font-weight:600;margin-left:6px}
-.st .l{font-size:18px;color:#c9cdd8;margin-top:8px;line-height:1.3}
+.st .l{font-size:20px;color:#c9cdd8;margin-top:8px;line-height:1.3}
 /* compare */
 table{width:100%;border-collapse:separate;border-spacing:0;margin-top:26px;font-size:22px}
 th,td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line)}
@@ -58,10 +58,10 @@ td.best{color:var(--gold);font-weight:800}
 .ev .d{font-size:15px;color:var(--mute);margin-top:4px;line-height:1.35}
 .ev.up .d{margin-bottom:6px}
 /* bullets */
-.pts{margin-top:34px;display:flex;flex-direction:column;gap:16px;max-width:1080px}
-.pt{display:flex;gap:18px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 22px}
+.pts{margin-top:40px;display:flex;flex-direction:column;gap:20px;max-width:1100px}
+.pt{display:flex;gap:20px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 24px}
 .pt .i{flex:0 0 38px;height:38px;border-radius:10px;background:var(--acc);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px}
-.pt .x{font-size:23px;line-height:1.35}
+.pt .x{font-size:26px;line-height:1.35}
 .pt .x b{color:#fff}
 /* quote */
 .q{margin-top:70px;max-width:1040px;font-size:40px;line-height:1.35;font-weight:700}
@@ -95,7 +95,7 @@ const B={
  quote:s=>head(s)+`<div class="q a" data-in="0.8">${md(s.quote)}</div>${s.source?`<div class="qs a" data-in="2.0">${esc(s.source)}</div>`:''}`,
  cta:s=>`<div class="a lead" data-in="0.3">If you want to learn more about the AI and robotics scene here in China, please go to</div><div class="a url" data-in="1.4">AITourChina.com</div><div class="a tag" data-in="2.6">AI Tour China · Explore China's tech frontier</div>${s.sources?`<div class="src a" data-in="1.0">Sources: ${esc(s.sources)}</div>`:''}`
 };
-function fit(el,min){let f=parseFloat(getComputedStyle(el).fontSize);while((el.scrollWidth>el.clientWidth+1||el.scrollHeight>el.clientHeight*1.02&&el.tagName!=='H1')&&f>min){f-=1;el.style.fontSize=f+'px'}}
+function fit(el,min){let f=parseFloat(getComputedStyle(el).fontSize);while(el.scrollWidth>el.clientWidth+1&&f>min){f-=2;el.style.fontSize=f+'px'}}
 function setup(video,timeline){
   TL=timeline;const r=document.documentElement.style;
   if(video.accent)r.setProperty('--acc',video.accent);if(video.accent2)r.setProperty('--acc2',video.accent2);
