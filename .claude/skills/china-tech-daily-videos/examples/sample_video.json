@@ -1,0 +1,42 @@
+{
+  "slug": "2026-11-30-01-huawei-ascend-950",
+  "title": "Huawei's Ascend 950 vs Nvidia",
+  "brand": "AI Tour China · Nov 30, 2026",
+  "accent": "#e5242c",
+  "accent2": "#ff6b6b",
+  "sources": ["Huawei Connect 2025 keynote", "Tom's Hardware", "TechRadar", "TrendForce"],
+  "scenes": [
+    {"type": "title", "kicker": "Huawei · AI chips", "title": "Ascend 950", "subtitle": "China's most powerful AI chip, and how it really stacks up against Nvidia.", "tag": "Week of Nov 24, 2026",
+     "narration": "This is Huawei's Ascend 950, the most powerful AI chip Huawei has built so far. Let's look at the real numbers."},
+    {"type": "stats", "kicker": "Compute per chip", "title": "Same die, two versions", "items": [
+       {"value": "1", "unit": "PFLOPS", "label": "FP8 compute"},
+       {"value": "2", "unit": "PFLOPS", "label": "FP4 compute"},
+       {"value": "144", "unit": "GB", "label": "HBM on the 950DT"},
+       {"value": "4.0", "unit": "TB/s", "label": "Memory bandwidth (950DT)"}],
+     "note": "Huawei's own figures, with no independent benchmarks yet.",
+     "narration": "Each chip delivers one petaflop at FP8, and two at FP4. The training version, the 950DT, carries 144 gigabytes of HBM at 4 terabytes per second."},
+    {"type": "compare", "kicker": "Head to head", "title": "Ascend 950DT vs Nvidia", "columns": ["Ascend 950DT", "Nvidia H200", "Nvidia B200"], "highlight": 0,
+     "rows": [
+       {"label": "FP8 compute", "values": ["1 PF", "~1 PF", "4.5 PF"], "best": 2},
+       {"label": "Memory", "values": ["144 GB", "141 GB", "192 GB"], "best": 2},
+       {"label": "Bandwidth", "values": ["4.0 TB/s", "4.8 TB/s", "8.0 TB/s"], "best": 2},
+       {"label": "Interconnect", "values": ["2.0 TB/s", "0.9 TB/s", "1.8 TB/s"], "best": 0}],
+     "note": "Nvidia figures are dense, per GPU.",
+     "narration": "On FP8, the 950 roughly matches Nvidia's H200, but Blackwell's B200 is far ahead. Where Huawei wins is chip to chip interconnect, at 2 terabytes per second."},
+    {"type": "bars", "kicker": "Generation leap", "title": "Interconnect bandwidth", "items": [
+       {"label": "Ascend 910C", "sub": "2024–25", "value": 784, "display": "784 GB/s", "dim": true},
+       {"label": "Ascend 950", "sub": "2026", "value": 2000, "display": "2,000 GB/s"}],
+     "narration": "That's two and a half times faster than last generation's Ascend 910C."},
+    {"type": "timeline", "kicker": "What's next", "title": "The Ascend roadmap", "events": [
+       {"date": "Q1 2026", "title": "950PR", "detail": "Shipping"},
+       {"date": "Q4 2026", "title": "950DT", "detail": "SuperPoD"},
+       {"date": "2027", "title": "Ascend 960"},
+       {"date": "2028", "title": "Ascend 970"}],
+     "narration": "The 950PR shipped in early 2026, and the 950DT powers Huawei's SuperPoD from the fourth quarter. The 960 and 970 follow in 2027 and 2028."},
+    {"type": "bullets", "kicker": "Why it matters", "title": "Huawei's strategy: scale", "points": [
+       "**8,192 chips** in one Atlas 950 SuperPoD",
+       "**8 exaflops** of FP8 compute per SuperPoD",
+       "Trades per-chip power for **sheer numbers**"],
+     "narration": "Huawei's real answer is scale: 8,192 chips in one SuperPoD, for 8 exaflops of compute."}
+  ]
+}
